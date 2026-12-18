@@ -1,0 +1,376 @@
+{
+ "version": 1,
+ "licence": "CC0 1.0 (Poly Haven)",
+ "surfaces": {
+  "asphalt": {
+   "asset": "asphalt_02",
+   "a": "asphalt_a.webp",
+   "mean": [
+    0.3548,
+    0.3521,
+    0.3314
+   ],
+   "n": "asphalt_n.webp",
+   "arm": "asphalt_arm.webp"
+  },
+  "laterite": {
+   "asset": "red_laterite_soil_stones",
+   "a": "laterite_a.webp",
+   "mean": [
+    0.3957,
+    0.2443,
+    0.1817
+   ],
+   "n": "laterite_n.webp",
+   "arm": "laterite_arm.webp"
+  },
+  "grass": {
+   "asset": "forrest_ground_01",
+   "a": "grass_a.webp",
+   "mean": [
+    0.5678,
+    0.5295,
+    0.3655
+   ],
+   "n": "grass_n.webp",
+   "arm": "grass_arm.webp"
+  },
+  "drygrass": {
+   "asset": "grass_ground",
+   "a": "drygrass_a.webp",
+   "mean": [
+    0.4309,
+    0.3778,
+    0.2426
+   ],
+   "n": "drygrass_n.webp",
+   "arm": "drygrass_arm.webp"
+  },
+  "cliff": {
+   "asset": "cliff_side",
+   "a": "cliff_a.webp",
+   "mean": [
+    0.4858,
+    0.3236,
+    0.1936
+   ],
+   "n": "cliff_n.webp",
+   "arm": "cliff_arm.webp"
+  },
+  "mossrock": {
+   "asset": "mossy_rock",
+   "a": "mossrock_a.webp",
+   "mean": [
+    0.4251,
+    0.4181,
+    0.34
+   ],
+   "n": "mossrock_n.webp",
+   "arm": "mossrock_arm.webp"
+  },
+  "plaster": {
+   "asset": "painted_plaster_wall",
+   "a": "plaster_a.webp",
+   "mean": [
+    0.67,
+    0.6385,
+    0.6264
+   ],
+   "n": "plaster_n.webp",
+   "arm": "plaster_arm.webp"
+  }
+ },
+ "skies": {
+  "ghat": {
+   "asset": "champagne_castle_1",
+   "bg": "sky_ghat.webp",
+   "fog": "sky_ghat_fog.webp",
+   "hdr": "sky_ghat.hdr",
+   "sunU": 0.3567,
+   "sunV": 0.702,
+   "sunPeak": 5.9,
+   "mean": 0.463
+  },
+  "highway": {
+   "asset": "farm_field",
+   "bg": "sky_highway.webp",
+   "fog": "sky_highway_fog.webp",
+   "hdr": "sky_highway.hdr",
+   "sunU": 0.6037,
+   "sunV": 0.794,
+   "sunPeak": 25.9,
+   "mean": 0.685
+  },
+  "village": {
+   "asset": "approaching_storm",
+   "bg": "sky_village.webp",
+   "fog": "sky_village_fog.webp",
+   "hdr": "sky_village.hdr",
+   "sunU": 0.6002,
+   "sunV": 0.6062,
+   "sunPeak": 1015.6,
+   "mean": 0.528
+  },
+  "monsoon": {
+   "asset": "farmland_overcast",
+   "bg": "sky_monsoon.webp",
+   "fog": "sky_monsoon_fog.webp",
+   "hdr": "sky_monsoon.hdr",
+   "sunU": 0.7802,
+   "sunV": 0.5358,
+   "sunPeak": 17.1,
+   "mean": 0.664
+  },
+  "city": {
+   "asset": "kloofendal_48d_partly_cloudy_puresky",
+   "bg": "sky_city.webp",
+   "fog": "sky_city_fog.webp",
+   "hdr": "sky_city.hdr",
+   "sunU": 0.5947,
+   "sunV": 0.7669,
+   "sunPeak": 60449.8,
+   "mean": 0.674
+  }
+ },
+ "credits": [
+  "asphalt_02 (texture), Poly Haven, CC0",
+  "red_laterite_soil_stones (texture), Poly Haven, CC0",
+  "forrest_ground_01 (texture), Poly Haven, CC0",
+  "grass_ground (texture), Poly Haven, CC0",
+  "cliff_side (texture), Poly Haven, CC0",
+  "mossy_rock (texture), Poly Haven, CC0",
+  "painted_plaster_wall (texture), Poly Haven, CC0",
+  "champagne_castle_1 (sky), Poly Haven, CC0",
+  "farm_field (sky), Poly Haven, CC0",
+  "approaching_storm (sky), Poly Haven, CC0",
+  "farmland_overcast (sky), Poly Haven, CC0",
+  "kloofendal_48d_partly_cloudy_puresky (sky), Poly Haven, CC0",
+  "tree_small_02 (tree model, rendered to leaf cards), Poly Haven, CC0",
+  "island_tree_01 (tree model, rendered to leaf cards), Poly Haven, CC0",
+  "grass_medium_01 (plant model, rendered to cards), Poly Haven, CC0",
+  "grass_medium_02 (plant model, rendered to cards), Poly Haven, CC0",
+  "fern_02 (plant model, rendered to cards), Poly Haven, CC0",
+  "rock_face_01 (scanned rock), Poly Haven, CC0",
+  "rock_face_02 (scanned rock), Poly Haven, CC0",
+  "rock_moss_set_01 (scanned rock), Poly Haven, CC0",
+  "rock_moss_set_02 (scanned rock), Poly Haven, CC0",
+  "boulder_01 (scanned rock), Poly Haven, CC0",
+  "rock_07 (scanned rock), Poly Haven, CC0",
+  "rock_09 (scanned rock), Poly Haven, CC0",
+  "shrub_02 (plant model), Poly Haven, CC0",
+  "shrub_03 (plant model), Poly Haven, CC0",
+  "shrub_04 (plant model), Poly Haven, CC0",
+  "nettle_plant (plant model), Poly Haven, CC0",
+  "periwinkle_plant (plant model), Poly Haven, CC0",
+  "weed_plant_02 (plant model), Poly Haven, CC0",
+  "dandelion_01 (plant model), Poly Haven, CC0",
+  "island_tree_02 (tree model, thinned for real time), Poly Haven, CC0",
+  "tree_small_02 (tree model, thinned for real time), Poly Haven, CC0"
+ ],
+ "trees": {
+  "neem": {
+   "asset": "tree_small_02",
+   "atlas": "tree_neem.webp",
+   "imp": "tree_neem_imp.webp",
+   "size": [
+    2.916700005531311,
+    4.556740965694189,
+    4.292477130889893
+   ],
+   "min": [
+    -1.3089934587478638,
+    -0.02410384640097618,
+    -1.3826267719268799
+   ],
+   "hh": 2.4150727118179205
+  },
+  "broad": {
+   "asset": "island_tree_01",
+   "atlas": "tree_broad.webp",
+   "imp": "tree_broad_imp.webp",
+   "size": [
+    4.755149602890015,
+    5.02744660153985,
+    4.8176796436309814
+   ],
+   "min": [
+    -2.3444457054138184,
+    -0.020327899605035782,
+    -2.583538055419922
+   ],
+   "hh": 2.6645466988161206
+  }
+ },
+ "plants": {
+  "atlas": "plants.webp",
+  "cols": 4,
+  "rows": 2,
+  "kinds": [
+   "grass",
+   "grass",
+   "grass",
+   "grass",
+   "wisp",
+   "wisp",
+   "fern",
+   "fern"
+  ]
+ },
+ "props": {
+  "rockface1": {
+   "file": "props_rockface1.glb",
+   "kind": "rock",
+   "asset": "rock_face_01",
+   "variants": [
+    "rock_face_01"
+   ]
+  },
+  "rockface2": {
+   "file": "props_rockface2.glb",
+   "kind": "rock",
+   "asset": "rock_face_02",
+   "variants": [
+    "rock_face_02"
+   ]
+  },
+  "mossrocks1": {
+   "file": "props_mossrocks1.glb",
+   "kind": "rock",
+   "asset": "rock_moss_set_01",
+   "variants": [
+    "rock_moss_set_01_rock01",
+    "rock_moss_set_01_rock02",
+    "rock_moss_set_01_rock03",
+    "rock_moss_set_01_rock04",
+    "rock_moss_set_01_rock05",
+    "rock_moss_set_01_rock06"
+   ]
+  },
+  "mossrocks2": {
+   "file": "props_mossrocks2.glb",
+   "kind": "rock",
+   "asset": "rock_moss_set_02",
+   "variants": [
+    "rock_moss_set_02_rock08",
+    "rock_moss_set_02_rock09",
+    "rock_moss_set_02_rock12",
+    "rock_moss_set_02_rock13",
+    "rock_moss_set_02_rock10",
+    "rock_moss_set_02_rock11",
+    "rock_moss_set_02_rock07"
+   ]
+  },
+  "boulder": {
+   "file": "props_boulder.glb",
+   "kind": "rock",
+   "asset": "boulder_01",
+   "variants": [
+    "boulder_01"
+   ]
+  },
+  "rock7": {
+   "file": "props_rock7.glb",
+   "kind": "rock",
+   "asset": "rock_07",
+   "variants": [
+    "rock_07"
+   ]
+  },
+  "rock9": {
+   "file": "props_rock9.glb",
+   "kind": "rock",
+   "asset": "rock_09",
+   "variants": [
+    "rock_09_LOD0"
+   ]
+  },
+  "shrub2": {
+   "file": "props_shrub2.glb",
+   "kind": "plant",
+   "asset": "shrub_02",
+   "variants": [
+    "shrub_02_a",
+    "shrub_02_b",
+    "shrub_02_c",
+    "shrub_02_d"
+   ]
+  },
+  "shrub3": {
+   "file": "props_shrub3.glb",
+   "kind": "plant",
+   "asset": "shrub_03",
+   "variants": [
+    "shrub_03_a",
+    "shrub_03_b",
+    "shrub_03_c",
+    "shrub_03_d"
+   ]
+  },
+  "shrub4": {
+   "file": "props_shrub4.glb",
+   "kind": "plant",
+   "asset": "shrub_04",
+   "variants": [
+    "shrub_04"
+   ]
+  },
+  "nettle": {
+   "file": "props_nettle.glb",
+   "kind": "plant",
+   "asset": "nettle_plant",
+   "variants": [
+    "nettle_plant_medium_a_LOD0",
+    "nettle_plant_medium_b_LOD0",
+    "nettle_plant_small_a_LOD0",
+    "nettle_plant_small_b_LOD0",
+    "nettle_plant_tall_a_LOD0",
+    "nettle_plant_tall_b_LOD0"
+   ]
+  },
+  "periwinkle": {
+   "file": "props_periwinkle.glb",
+   "kind": "flower",
+   "asset": "periwinkle_plant",
+   "variants": [
+    "periwinkle_plant_04_LOD0",
+    "periwinkle_plant_06_LOD0",
+    "periwinkle_plant_03_LOD0",
+    "periwinkle_plant_02_LOD0",
+    "periwinkle_plant_05_LOD0",
+    "periwinkle_plant_01_LOD0"
+   ]
+  },
+  "weed": {
+   "file": "props_weed.glb",
+   "kind": "plant",
+   "asset": "weed_plant_02",
+   "variants": [
+    "weed_plant_02_a_LOD0",
+    "weed_plant_02_b_LOD0",
+    "weed_plant_02_c_LOD0",
+    "weed_plant_02_d_LOD0",
+    "weed_plant_02_e_LOD0"
+   ]
+  },
+  "dandelion": {
+   "file": "props_dandelion.glb",
+   "kind": "flower",
+   "asset": "dandelion_01",
+   "variants": [
+    "dandelion_01_c_LOD0",
+    "dandelion_01_d_LOD0",
+    "dandelion_01_e_LOD0"
+   ]
+  }
+ },
+ "trees3d": {
+  "island": {
+   "file": "tree3d_island.glb",
+   "asset": "island_tree_02"
+  },
+  "small": {
+   "file": "tree3d_small.glb",
+   "asset": "tree_small_02"
+  }
+ }
+}
