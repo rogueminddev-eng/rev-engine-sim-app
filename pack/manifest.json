@@ -82,14 +82,14 @@
  },
  "skies": {
   "ghat": {
-   "asset": "champagne_castle_1",
+   "asset": "fouriesburg_mountain_cloudy",
    "bg": "sky_ghat.webp",
    "fog": "sky_ghat_fog.webp",
    "hdr": "sky_ghat.hdr",
-   "sunU": 0.3567,
-   "sunV": 0.702,
-   "sunPeak": 5.9,
-   "mean": 0.463
+   "sunU": 0.6042,
+   "sunV": 0.6823,
+   "sunPeak": 4.1,
+   "mean": 0.718
   },
   "highway": {
    "asset": "farm_field",
@@ -112,14 +112,14 @@
    "mean": 0.528
   },
   "monsoon": {
-   "asset": "farmland_overcast",
+   "asset": "kloofendal_overcast",
    "bg": "sky_monsoon.webp",
    "fog": "sky_monsoon_fog.webp",
    "hdr": "sky_monsoon.hdr",
-   "sunU": 0.7802,
-   "sunV": 0.5358,
-   "sunPeak": 17.1,
-   "mean": 0.664
+   "sunU": 0.5898,
+   "sunV": 0.626,
+   "sunPeak": 5.9,
+   "mean": 0.674
   },
   "city": {
    "asset": "kloofendal_48d_partly_cloudy_puresky",
@@ -140,10 +140,10 @@
   "cliff_side (texture), Poly Haven, CC0",
   "mossy_rock (texture), Poly Haven, CC0",
   "painted_plaster_wall (texture), Poly Haven, CC0",
-  "champagne_castle_1 (sky), Poly Haven, CC0",
+  "fouriesburg_mountain_cloudy (sky), Poly Haven, CC0",
   "farm_field (sky), Poly Haven, CC0",
   "approaching_storm (sky), Poly Haven, CC0",
-  "farmland_overcast (sky), Poly Haven, CC0",
+  "kloofendal_overcast (sky), Poly Haven, CC0",
   "kloofendal_48d_partly_cloudy_puresky (sky), Poly Haven, CC0",
   "tree_small_02 (tree model, rendered to leaf cards), Poly Haven, CC0",
   "island_tree_01 (tree model, rendered to leaf cards), Poly Haven, CC0",
